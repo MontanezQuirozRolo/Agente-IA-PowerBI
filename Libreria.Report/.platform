@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Libreria"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac47f8a0-61c7-42be-abe7-acae765dbd09"
+  }
+}

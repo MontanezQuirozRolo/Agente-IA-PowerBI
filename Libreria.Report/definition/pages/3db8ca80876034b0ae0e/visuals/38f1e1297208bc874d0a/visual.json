@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "38f1e1297208bc874d0a",
+  "position": {
+    "x": 311.70731707317071,
+    "y": 273.65853658536582,
+    "z": 2,
+    "height": 434.63414634146341,
+    "width": 851.70731707317066,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "qnaVisual",
+    "objects": {
+      "hiddenProperties": [
+        {
+          "properties": {
+            "savedUtterance": {
+              "expr": {
+                "Literal": {
+                  "Value": "'tendencia de las ventas totales por Ciencia Ficción (genero)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

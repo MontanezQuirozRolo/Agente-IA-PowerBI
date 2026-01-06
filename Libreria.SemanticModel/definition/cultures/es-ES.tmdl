@@ -1,0 +1,3528 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim cliente": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Clientes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.SK_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes",
+			          "ConceptualProperty": "SK_Cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SK cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK cliente": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK_Cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.ID_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes",
+			          "ConceptualProperty": "ID_Cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID cliente": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes",
+			          "ConceptualProperty": "Nombre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nombre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.email": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes",
+			          "ConceptualProperty": "Email"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "email": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "email": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "correspondence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "message": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "communication": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.telefono": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Clientes",
+			          "ConceptualProperty": "Telefono"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "telefono": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "telefono": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim libro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim libro": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Libros": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.SK_libro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "SK_Libro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SK libro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK libro": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK_Libro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.ID_libro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "ID_Libro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID libro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID libro": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Libro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.titulo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "Titulo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "titulo": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.autor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "Autor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "autor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "autor": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "autore": {
+			            "LastModified": "2026-01-04T02:55:35.6794417Z"
+			          }
+			        },
+			        {
+			          "autore": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "Genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "genero": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.precio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "Precio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "precio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "precio": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_libro.stock": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Libros",
+			          "ConceptualProperty": "Stock"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stock": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stock": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "inventory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim proveedore": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim proveedore": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Proveedores": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore.SK_proveedor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores",
+			          "ConceptualProperty": "SK_Proveedor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SK proveedor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK_Proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore.ID_proveedor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores",
+			          "ConceptualProperty": "ID_Proveedor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID proveedor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore.nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores",
+			          "ConceptualProperty": "Nombre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nombre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore.direccion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores",
+			          "ConceptualProperty": "Direccion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "direccion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "direccion": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_proveedore.telefono": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Proveedores",
+			          "ConceptualProperty": "Telefono"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "telefono": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "telefono": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact venta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact venta": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Fact_Ventas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.ID_venta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "ID_Venta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID venta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID venta": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Venta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification venta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity venta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier venta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential venta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.ID_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "ID_Cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ID cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID cliente": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.ID_libro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "ID_Libro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ID libro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID libro": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Libro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "Fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "date": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_venta.cantidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "Cantidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cantidad": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cantidad": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.precio_unitario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "Precio_Unitario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "precio unitario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "precio unitario": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Precio_Unitario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "total": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "fact_venta.ID_proveedor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Ventas",
+			          "ConceptualProperty": "ID_Proveedor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ID proveedor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential proveedor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim fecha": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Fechas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "date": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_fecha.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "año": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.mes_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Mes Nombre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mes nombre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me nombre": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "por": {
+			            "LastModified": "2026-01-04T04:10:11.7278345Z"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "día": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.día_semana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Día Semana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día semana": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "día semana": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.nombre_día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Nombre Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nombre día": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_fecha.semana_año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Fechas",
+			          "ConceptualProperty": "Semana Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semana año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "semana año": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dax": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dax": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_totales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas Totales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas totales": {}
+			        },
+			        {
+			          "ventas totales": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vendio": {
+			            "LastModified": "2026-01-04T02:13:24.366Z"
+			          }
+			        },
+			        {
+			          "vendio": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        },
+			        {
+			          "ventas": {
+			            "LastModified": "2026-01-04T02:13:29.549Z"
+			          }
+			        },
+			        {
+			          "ventas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        },
+			        {
+			          "ingreso": {
+			            "LastModified": "2026-01-04T02:13:36.519Z"
+			          }
+			        },
+			        {
+			          "ingreso": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        },
+			        {
+			          "facturado": {
+			            "LastModified": "2026-01-04T02:13:45.413Z"
+			          }
+			        },
+			        {
+			          "facturado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        },
+			        {
+			          "mejore": {
+			            "LastModified": "2026-01-04T02:59:59.3326446Z"
+			          }
+			        },
+			        {
+			          "mejore": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Source": {
+			              "Type": "User"
+			            }
+			          }
+			        },
+			        {
+			          "tendencia": {
+			            "LastModified": "2026-01-04T04:09:59.1426127Z"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.cantidad_vendida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Cantidad Vendida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cantidad vendida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cantidad vendida": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Libros Vendidos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Libros Vendidos": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dax.precio_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Precio Promedio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "precio promedio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "precio promedio": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.n_ventas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "N° Ventas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "n° ventas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "n° ventas": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ticket_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ticket Promedio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ticket promedio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ticket promedio": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Precio Promedio por Libro": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Precio Promedio por Libro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dax.clientes_únicos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Clientes Únicos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "clientes únicos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "clientes únicos": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Clientes": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Clientes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_por_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas por Cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas por cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ventas por cliente": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_YTD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas YTD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas YTD": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ventas YTD": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "venta year to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_año_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas Año Anterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas año anterior": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ventas año anterior": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.crecimiento_YoY_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Crecimiento YoY %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "crecimiento YoY %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "crecimiento YoY %": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "crecimiento yoy percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "crecimiento yoy pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_por_libro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas por Libro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas por libro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ventas por libro": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ranking_libros": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ranking Libros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking libros": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ranking libros": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ranking_clientes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ranking Clientes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking clientes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ranking clientes": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dax.ventas_por_proveedor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dax",
+			          "ConceptualProperty": "Ventas por Proveedor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ventas por proveedor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ventas por proveedor": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_venta_has_dim_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_dim_fechas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_venta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_fact_ventas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dim_proveedore": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_dim_proveedores"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "fact_venta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_fact_ventas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dim_libro": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dim_libro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_dim_libros"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "fact_venta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_fact_ventas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dim_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_dim_clientes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "fact_venta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_fact_ventas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_por_proveedor": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_por_proveedor": {
+			          "Target": {
+			            "Entity": "dax.ventas_por_proveedor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_por_proveedor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_por_proveedor"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ranking_clientes": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ranking_clientes": {
+			          "Target": {
+			            "Entity": "dax.ranking_clientes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ranking_clientes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ranking_clientes"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ranking_libros": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ranking_libros": {
+			          "Target": {
+			            "Entity": "dax.ranking_libros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ranking_libros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ranking_libros"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_por_libro": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_por_libro": {
+			          "Target": {
+			            "Entity": "dax.ventas_por_libro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_por_libro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_por_libro"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_crecimiento_YoY_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.crecimiento_YoY_": {
+			          "Target": {
+			            "Entity": "dax.crecimiento_YoY_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.crecimiento_YoY_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_crecimiento_YoY_"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_año_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_año_anterior": {
+			          "Target": {
+			            "Entity": "dax.ventas_año_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_año_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_año_anterior"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_YTD": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_YTD": {
+			          "Target": {
+			            "Entity": "dax.ventas_YTD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_YTD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_YTD"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_dax_ventas_YTD": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dax.ventas_YTD": {
+			          "Target": {
+			            "Entity": "dax.ventas_YTD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_YTD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_ventas_YTD"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_por_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_por_cliente": {
+			          "Target": {
+			            "Entity": "dax.ventas_por_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_por_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_por_cliente"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_clientes_únicos": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.clientes_únicos": {
+			          "Target": {
+			            "Entity": "dax.clientes_únicos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.clientes_únicos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_clientes_únicos"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ticket_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ticket_promedio": {
+			          "Target": {
+			            "Entity": "dax.ticket_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ticket_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ticket_promedio"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_n_ventas": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.n_ventas": {
+			          "Target": {
+			            "Entity": "dax.n_ventas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.n_ventas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_n_ventas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_precio_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.precio_promedio": {
+			          "Target": {
+			            "Entity": "dax.precio_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.precio_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_precio_promedio"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_cantidad_vendida": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.cantidad_vendida": {
+			          "Target": {
+			            "Entity": "dax.cantidad_vendida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.cantidad_vendida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_cantidad_vendida"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_dax_ventas_totales": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "dax.ventas_totales": {
+			          "Target": {
+			            "Entity": "dax.ventas_totales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "dax.ventas_totales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ventas_totales"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_semana_año": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.semana_año": {
+			          "Target": {
+			            "Entity": "dim_fecha.semana_año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.semana_año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_semana_años"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_nombre_día": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.nombre_día": {
+			          "Target": {
+			            "Entity": "dim_fecha.nombre_día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.nombre_día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_nombre_días"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_día_semana": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.día_semana": {
+			          "Target": {
+			            "Entity": "dim_fecha.día_semana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.día_semana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_día_semanas"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_día": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.día": {
+			          "Target": {
+			            "Entity": "dim_fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_días"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_mes_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.mes_nombre": {
+			          "Target": {
+			            "Entity": "dim_fecha.mes_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.mes_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_mes_nombres"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.me": {
+			          "Target": {
+			            "Entity": "dim_fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_me"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.año": {
+			          "Target": {
+			            "Entity": "dim_fecha.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_años"
+			        }
+			      ]
+			    },
+			    "dim_fecha_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Fechas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha"
+			          }
+			        },
+			        "dim_fecha.fecha": {
+			          "Target": {
+			            "Entity": "dim_fecha.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_fecha"
+			            },
+			            "Object": {
+			              "Role": "dim_fecha.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_fechas_have_fechas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_total": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "fact_venta.total": {
+			          "Target": {
+			            "Entity": "fact_venta.total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "fact_venta.total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_totals"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_precio_unitario": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "fact_venta.precio_unitario": {
+			          "Target": {
+			            "Entity": "fact_venta.precio_unitario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "fact_venta.precio_unitario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_precio_unitarios"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_cantidad": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "fact_venta.cantidad": {
+			          "Target": {
+			            "Entity": "fact_venta.cantidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "fact_venta.cantidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_cantidads"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "fact_venta.fecha": {
+			          "Target": {
+			            "Entity": "fact_venta.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "fact_venta.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_fechas"
+			        }
+			      ]
+			    },
+			    "fact_venta_has_ID_venta": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Ventas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_venta": {
+			          "Target": {
+			            "Entity": "fact_venta"
+			          }
+			        },
+			        "fact_venta.ID_venta": {
+			          "Target": {
+			            "Entity": "fact_venta.ID_venta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_venta"
+			            },
+			            "Object": {
+			              "Role": "fact_venta.ID_venta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_ventas_have_ID_ventas"
+			        }
+			      ]
+			    },
+			    "dim_proveedore_has_telefono": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Proveedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        },
+			        "dim_proveedore.telefono": {
+			          "Target": {
+			            "Entity": "dim_proveedore.telefono"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore.telefono"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_telefonos"
+			        }
+			      ]
+			    },
+			    "dim_proveedore_has_direccion": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Proveedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        },
+			        "dim_proveedore.direccion": {
+			          "Target": {
+			            "Entity": "dim_proveedore.direccion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore.direccion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_direccions"
+			        }
+			      ]
+			    },
+			    "dim_proveedore_has_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Proveedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        },
+			        "dim_proveedore.nombre": {
+			          "Target": {
+			            "Entity": "dim_proveedore.nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore.nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_nombres"
+			        }
+			      ]
+			    },
+			    "dim_proveedore_has_ID_proveedor": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Proveedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        },
+			        "dim_proveedore.ID_proveedor": {
+			          "Target": {
+			            "Entity": "dim_proveedore.ID_proveedor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore.ID_proveedor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_ID_proveedors"
+			        }
+			      ]
+			    },
+			    "dim_proveedore_has_SK_proveedor": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Proveedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_proveedore": {
+			          "Target": {
+			            "Entity": "dim_proveedore"
+			          }
+			        },
+			        "dim_proveedore.SK_proveedor": {
+			          "Target": {
+			            "Entity": "dim_proveedore.SK_proveedor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_proveedore"
+			            },
+			            "Object": {
+			              "Role": "dim_proveedore.SK_proveedor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_proveedores_have_SK_proveedors"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_stock": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.stock": {
+			          "Target": {
+			            "Entity": "dim_libro.stock"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.stock"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_stocks"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_precio": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.precio": {
+			          "Target": {
+			            "Entity": "dim_libro.precio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.precio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_precios"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_genero": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.genero": {
+			          "Target": {
+			            "Entity": "dim_libro.genero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.genero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_generos"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_autor": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.autor": {
+			          "Target": {
+			            "Entity": "dim_libro.autor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.autor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_autors"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_titulo": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.titulo": {
+			          "Target": {
+			            "Entity": "dim_libro.titulo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.titulo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_titulos"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_ID_libro": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.ID_libro": {
+			          "Target": {
+			            "Entity": "dim_libro.ID_libro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.ID_libro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_ID_libros"
+			        }
+			      ]
+			    },
+			    "dim_libro_has_SK_libro": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Libros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_libro": {
+			          "Target": {
+			            "Entity": "dim_libro"
+			          }
+			        },
+			        "dim_libro.SK_libro": {
+			          "Target": {
+			            "Entity": "dim_libro.SK_libro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_libro"
+			            },
+			            "Object": {
+			              "Role": "dim_libro.SK_libro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_libros_have_SK_libros"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_telefono": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.telefono": {
+			          "Target": {
+			            "Entity": "dim_cliente.telefono"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.telefono"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_telefonos"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_email": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.email": {
+			          "Target": {
+			            "Entity": "dim_cliente.email"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.email"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_emails"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.nombre": {
+			          "Target": {
+			            "Entity": "dim_cliente.nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_nombres"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_ID_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.ID_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.ID_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.ID_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_ID_clientes"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_SK_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.SK_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.SK_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.SK_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_SK_clientes"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

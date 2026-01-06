@@ -1,0 +1,78 @@
+table Dim_Libros
+	lineageTag: cc3f3c8a-c0d9-4675-9556-148eeb3541e8
+
+	column SK_Libro
+		dataType: int64
+		formatString: 0
+		lineageTag: b12e3900-0a7f-4d01-884c-f3b86fea89bd
+		summarizeBy: none
+		sourceColumn: SK_Libro
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Libro
+		dataType: int64
+		formatString: 0
+		lineageTag: 6fa8783a-7288-4540-9f39-530be05de4c4
+		summarizeBy: none
+		sourceColumn: ID_Libro
+
+		annotation SummarizationSetBy = Automatic
+
+	column Titulo
+		dataType: string
+		lineageTag: 515dc476-8254-4586-846e-ac79c1bd5792
+		summarizeBy: none
+		sourceColumn: Titulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Autor
+		dataType: string
+		lineageTag: b4ebe6e2-5f8b-4f78-baa3-88c95311a33a
+		summarizeBy: none
+		sourceColumn: Autor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Genero
+		dataType: string
+		lineageTag: cfebc55f-69c7-4ee7-b3a1-ad656a192bc4
+		summarizeBy: none
+		sourceColumn: Genero
+
+		annotation SummarizationSetBy = Automatic
+
+	column Precio
+		dataType: double
+		lineageTag: b145e0ce-8e74-408e-bcb7-8b259a24498f
+		summarizeBy: none
+		sourceColumn: Precio
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Stock
+		dataType: int64
+		formatString: 0
+		lineageTag: f7a7186b-f812-4a05-8a51-1002ecf6f7ee
+		summarizeBy: none
+		sourceColumn: Stock
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Libros = m
+		mode: import
+		source =
+				let
+				    Origen = Sql.Databases("ROLOLAP"),
+				    DWH_Libreria = Origen{[Name="DWH_Libreria"]}[Data],
+				    dbo_Dim_Libros = DWH_Libreria{[Schema="dbo",Item="Dim_Libros"]}[Data]
+				in
+				    dbo_Dim_Libros
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

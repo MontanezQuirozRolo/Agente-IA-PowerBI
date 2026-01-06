@@ -1,0 +1,138 @@
+table Dax
+	lineageTag: 4e915a0b-a5dc-4353-92b9-69ac6cafbb0a
+
+	/// Monto total facturado. Usar esta medida para cualquier consulta sobre ingresos o dinero.
+	measure 'Ventas Totales' =
+			
+			SUM ( Fact_Ventas[Total] )
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 556dcd85-87b0-4fa6-86a1-065901a79047
+
+	measure 'Cantidad Vendida' =
+			
+			SUM ( Fact_Ventas[Cantidad] )
+		formatString: 0
+		lineageTag: d0c38cec-ae2b-46a5-bcc5-e38d76000be9
+
+	measure 'Precio Promedio' =
+			
+			DIVIDE (
+			    [Ventas Totales],
+			    [Cantidad Vendida]
+			)
+		lineageTag: 65783d62-3dec-422e-9717-9c9fc49f447b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'N° Ventas' =
+			
+			COUNT ( Fact_Ventas[ID_Venta] )
+		formatString: 0
+		lineageTag: a980e736-d612-41b7-a133-68d15c1f89f1
+
+	measure 'Ticket Promedio' =
+			
+			DIVIDE (
+			    [Ventas Totales],
+			    [N° Ventas]
+			)
+		lineageTag: acaffc99-3c8c-4298-bd5e-83f71c16c5e0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Clientes Únicos' =
+			
+			DISTINCTCOUNT ( Fact_Ventas[ID_Cliente] )
+		formatString: 0
+		lineageTag: a0681022-f8d6-407a-8ba7-6ba2dcdfa707
+
+	measure 'Ventas por Cliente' =
+			
+			DIVIDE (
+			    [Ventas Totales],
+			    [Clientes Únicos]
+			)
+		lineageTag: 5a9e37df-6596-46a6-83e0-c689881099a6
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ventas YTD' =
+			
+			TOTALYTD (
+			    [Ventas Totales],
+			    Dim_Fechas[Fecha]
+			)
+		lineageTag: e7bf850c-7766-4d86-be21-2c2a520d117d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ventas Año Anterior' =
+			
+			CALCULATE (
+			    [Ventas Totales],
+			    SAMEPERIODLASTYEAR ( Dim_Fechas[Fecha] )
+			)
+		lineageTag: 0cab8ad4-9167-4c0f-827f-ecc091ed8dec
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Crecimiento YoY %' =
+			
+			DIVIDE (
+			    [Ventas Totales] - [Ventas Año Anterior],
+			    [Ventas Año Anterior]
+			)
+		lineageTag: 77d5b1f9-3f8d-40f8-ba92-541a537d2b64
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ventas por Libro' =
+			
+			[Ventas Totales]
+		lineageTag: cad0089e-4543-43e0-8e29-ab48097ed17f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ranking Libros' =
+			
+			RANKX (
+			    ALL ( Dim_Libros[Titulo] ),
+			    [Ventas Totales],
+			    ,
+			    DESC
+			)
+		formatString: 0
+		lineageTag: 297a83ff-d6fb-4b81-b90f-8a46ab712f67
+
+	measure 'Ranking Clientes' =
+			
+			RANKX (
+			    ALL ( Dim_Clientes[Nombre] ),
+			    [Ventas Totales],
+			    ,
+			    DESC
+			)
+		formatString: 0
+		lineageTag: a28efbcc-4b63-4f18-a0d0-148d4390641d
+
+	measure 'Ventas por Proveedor' =
+			
+			[Ventas Totales]
+		lineageTag: d75a316c-51ba-4935-b456-7d2da64c05c6
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Dax = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Columna1 = _t]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"Columna1", type text}}),
+				    #"Columnas quitadas" = Table.RemoveColumns(#"Tipo cambiado",{"Columna1"})
+				in
+				    #"Columnas quitadas"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

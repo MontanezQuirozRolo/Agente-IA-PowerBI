@@ -1,0 +1,120 @@
+table Dim_Fechas
+	lineageTag: ff3346d6-2bc1-43fd-a711-03bf829f40c5
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 5eaad777-5941-475e-977d-cd8dc1a32908
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 53b4d684-ec05-46bc-871a-84a853213c00
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b85754a-6ce7-4dad-b4ad-28ea76e1cdd7
+		summarizeBy: sum
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Nombre'
+		dataType: string
+		lineageTag: 75d7febe-9e93-4543-84df-1a34525f54f2
+		summarizeBy: none
+		sourceColumn: Mes Nombre
+		sortByColumn: Mes
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Día
+		dataType: int64
+		formatString: 0
+		lineageTag: 57018648-ab75-4c9b-ac46-7bfb7b5a5506
+		summarizeBy: sum
+		sourceColumn: Día
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Día Semana'
+		dataType: int64
+		formatString: 0
+		lineageTag: 291f6883-1216-42e2-a9e1-eca0c8e26ed3
+		summarizeBy: sum
+		sourceColumn: Día Semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nombre Día'
+		dataType: string
+		lineageTag: 1a9dec31-595d-4ca5-a4a6-75b2d96b5cfb
+		summarizeBy: none
+		sourceColumn: Nombre Día
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semana Año'
+		dataType: int64
+		formatString: 0
+		lineageTag: ab18697d-c266-426c-80b9-1ba1f9ca6ccd
+		summarizeBy: sum
+		sourceColumn: Semana Año
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Fechas = m
+		mode: import
+		source =
+				let
+				    // Referencia a la tabla de hechos
+				    Fuente = Fact_Ventas,
+				
+				    // Asegurar que la columna sea tipo fecha
+				    Fechas = Table.TransformColumnTypes(Fuente, {{"Fecha", type date}}),
+				
+				    // Obtener fecha mínima y máxima
+				    FechaInicio = List.Min(Fechas[Fecha]),
+				    FechaFin    = List.Max(Fechas[Fecha]),
+				
+				    // Crear lista de fechas
+				    ListaFechas = List.Dates(
+				        FechaInicio,
+				        Duration.Days(FechaFin - FechaInicio) + 1,
+				        #duration(1,0,0,0)
+				    ),
+				
+				    // Convertir a tabla
+				    Calendario = Table.FromList(ListaFechas, Splitter.SplitByNothing(), {"Fecha"}),
+				
+				    // Agregar columnas de calendario
+				    AgregarAño = Table.AddColumn(Calendario, "Año", each Date.Year([Fecha]), Int64.Type),
+				    AgregarMes = Table.AddColumn(AgregarAño, "Mes", each Date.Month([Fecha]), Int64.Type),
+				    AgregarNombreMes = Table.AddColumn(AgregarMes, "Mes Nombre", each Date.MonthName([Fecha]), type text),
+				    AgregarDia = Table.AddColumn(AgregarNombreMes, "Día", each Date.Day([Fecha]), Int64.Type),
+				    AgregarDiaSemana = Table.AddColumn(AgregarDia, "Día Semana", each Date.DayOfWeek([Fecha]) + 1, Int64.Type),
+				    AgregarNombreDia = Table.AddColumn(AgregarDiaSemana, "Nombre Día", each Date.DayOfWeekName([Fecha]), type text),
+				    AgregarSemana = Table.AddColumn(AgregarNombreDia, "Semana Año", each Date.WeekOfYear([Fecha]), Int64.Type),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(AgregarSemana,{{"Fecha", type date}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

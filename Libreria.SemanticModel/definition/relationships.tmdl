@@ -1,0 +1,16 @@
+relationship AutoDetected_305f2b83-ca26-4d02-84f6-cfa6bc6eecea
+	fromColumn: Fact_Ventas.ID_Cliente
+	toColumn: Dim_Clientes.ID_Cliente
+
+relationship AutoDetected_3a13ac29-e623-4ae2-9565-b462f6ee5436
+	fromColumn: Fact_Ventas.ID_Libro
+	toColumn: Dim_Libros.ID_Libro
+
+relationship AutoDetected_05c9c390-59b6-4685-802b-5422d820e223
+	fromColumn: Fact_Ventas.ID_Proveedor
+	toColumn: Dim_Proveedores.ID_Proveedor
+
+relationship 4ae1e5ed-fc43-7665-c323-5e70d1dd99c0
+	fromColumn: Fact_Ventas.Fecha
+	toColumn: Dim_Fechas.Fecha
+

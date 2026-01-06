@@ -1,0 +1,11 @@
+# Power BI Project ignore list
+*.pbix
+*.pbit
+.DS_Store
+.vscode/
+
+# Ignorar la caché local y configuraciones de usuario
+**/.pbi/localSettings.json
+**/.pbi/cache/
+**/localSettings.json
+.pbi/

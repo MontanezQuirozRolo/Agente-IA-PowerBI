@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 140,
+        "y": 50
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 53.75,
+            "y": 390.22680631619892
+          },
+          "nodeIndex": "Dim_Clientes",
+          "nodeLineageTag": "c660d4d1-1667-4538-85a2-12c0881b6a7b",
+          "size": {
+            "height": 220,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 901.25310610990232,
+            "y": 373.559831729528
+          },
+          "nodeIndex": "Dim_Fechas",
+          "nodeLineageTag": "ff3346d6-2bc1-43fd-a711-03bf829f40c5",
+          "size": {
+            "height": 293.42857142857144,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 909.35508497808473,
+            "y": 0
+          },
+          "nodeIndex": "Dim_Libros",
+          "nodeLineageTag": "cc3f3c8a-c0d9-4675-9556-148eeb3541e8",
+          "size": {
+            "height": 265.5,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 40.253106109902319,
+            "y": 24.143123516033256
+          },
+          "nodeIndex": "Dim_Proveedores",
+          "nodeLineageTag": "5c569013-12f9-47e0-9eec-e8c0508e7c07",
+          "size": {
+            "height": 212.5,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 463.2542240514274,
+            "y": 160.06274356091023
+          },
+          "nodeIndex": "Fact_Ventas",
+          "nodeLineageTag": "510ac6b4-b728-4839-80f2-61280b4fdf36",
+          "size": {
+            "height": 309.14285714285717,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1103.1019788681822,
+            "y": 61.494201579049729
+          },
+          "nodeIndex": "Dax",
+          "nodeLineageTag": "4e915a0b-a5dc-4353-92b9-69ac6cafbb0a",
+          "size": {
+            "height": 471.14285714285717,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 70,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

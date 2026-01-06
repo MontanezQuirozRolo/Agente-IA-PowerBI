@@ -1,0 +1,59 @@
+table Dim_Clientes
+	lineageTag: c660d4d1-1667-4538-85a2-12c0881b6a7b
+
+	column SK_Cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: dadef028-f79c-401f-ab8f-d80836816683
+		summarizeBy: none
+		sourceColumn: SK_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: b9fe11af-87ce-40cb-9689-908bed5b9845
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre
+		dataType: string
+		lineageTag: 855979fa-fd52-4560-87c7-410453e80081
+		summarizeBy: none
+		sourceColumn: Nombre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email
+		dataType: string
+		lineageTag: 657a9bb2-3e0a-4fd0-a3cb-4214107a2d2f
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column Telefono
+		dataType: string
+		lineageTag: c08558d7-c72f-4d42-8a5e-dfc61eea493b
+		summarizeBy: none
+		sourceColumn: Telefono
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Clientes = m
+		mode: import
+		source =
+				let
+				    Origen = Sql.Databases("ROLOLAP"),
+				    DWH_Libreria = Origen{[Name="DWH_Libreria"]}[Data],
+				    dbo_Dim_Clientes = DWH_Libreria{[Schema="dbo",Item="Dim_Clientes"]}[Data]
+				in
+				    dbo_Dim_Clientes
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

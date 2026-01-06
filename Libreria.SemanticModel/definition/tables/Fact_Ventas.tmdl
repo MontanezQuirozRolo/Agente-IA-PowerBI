@@ -1,0 +1,93 @@
+table Fact_Ventas
+	lineageTag: 510ac6b4-b728-4839-80f2-61280b4fdf36
+
+	column ID_Venta
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a383f0a-527f-4f21-b746-bb3908144262
+		summarizeBy: sum
+		sourceColumn: ID_Venta
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 968e4006-d1c1-43cf-972c-6824c78df3c8
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Libro
+		dataType: int64
+		formatString: 0
+		lineageTag: dcff88b2-6709-41c2-bba4-feddfb561eda
+		summarizeBy: none
+		sourceColumn: ID_Libro
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 80cc08a3-e0cb-434a-a7c9-46c02dad908b
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: f25b3715-02a5-45ca-9947-3c11e24d7953
+		summarizeBy: sum
+		sourceColumn: Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Precio_Unitario
+		dataType: double
+		lineageTag: 762f425b-49af-47c8-be35-d789f556d822
+		summarizeBy: sum
+		sourceColumn: Precio_Unitario
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total
+		dataType: double
+		lineageTag: 2e56231a-06bf-4b01-9581-4196c55812d8
+		summarizeBy: sum
+		sourceColumn: Total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ID_Proveedor
+		dataType: int64
+		formatString: 0
+		lineageTag: 04301f9d-a82c-4c1b-acc2-51712e28e18a
+		summarizeBy: none
+		sourceColumn: ID_Proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Sql.Databases("ROLOLAP"),
+				    DWH_Libreria = Origen{[Name="DWH_Libreria"]}[Data],
+				    dbo_Fact_Ventas = DWH_Libreria{[Schema="dbo",Item="Fact_Ventas"]}[Data]
+				in
+				    dbo_Fact_Ventas
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
